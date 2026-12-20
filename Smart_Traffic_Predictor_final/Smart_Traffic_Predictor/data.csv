@@ -1,0 +1,201 @@
+ID,Distance,Transport,Traffic,Departure,Arrival,Class Time,Duration,Late
+1,5,Motorcycle,Heavy,519,559,600,40,False
+2,32,Bus / Van,Heavy,484,582,540,98,True
+3,27,Motorcycle,Moderate,453,505,540,52,False
+4,19,Bus / Van,Light,450,482,540,32,False
+5,18,Motorcycle,Light,537,547,600,10,False
+6,35,Car,Light,471,532,540,61,False
+7,5,Bus / Van,Light,499,510,540,11,False
+8,29,Bus / Van,Moderate,522,599,600,77,False
+9,9,Car,Light,441,466,510,25,False
+10,5,Bus / Van,Moderate,516,542,600,26,False
+11,22,Car,Moderate,468,524,510,56,True
+12,40,Bus / Van,Moderate,434,531,510,97,True
+13,30,Bus / Van,Light,544,613,600,69,True
+14,31,Motorcycle,Heavy,563,628,600,65,True
+15,29,Bus / Van,Heavy,564,651,600,87,True
+16,32,Car,Heavy,538,621,600,83,True
+17,22,Car,Light,494,541,540,47,True
+18,6,Car,Light,509,520,540,11,False
+19,34,Motorcycle,Heavy,457,535,510,78,True
+20,19,Bus / Van,Moderate,442,493,510,51,False
+21,21,Car,Moderate,464,512,510,48,True
+22,16,Motorcycle,Moderate,422,464,510,42,False
+23,9,Bus / Van,Moderate,464,481,540,17,False
+24,38,Car,Heavy,542,622,600,80,True
+25,32,Bus / Van,Light,514,571,600,57,False
+26,27,Car,Heavy,487,542,540,55,True
+27,17,Bus / Van,Light,566,600,600,34,False
+28,34,Motorcycle,Moderate,573,638,600,65,True
+29,23,Motorcycle,Moderate,514,557,600,43,False
+30,19,Car,Light,452,489,540,37,False
+31,19,Motorcycle,Light,437,475,510,38,False
+32,10,Bus / Van,Moderate,569,615,600,46,True
+33,5,Car,Heavy,466,503,510,37,False
+34,23,Bus / Van,Moderate,513,585,540,72,True
+35,36,Motorcycle,Heavy,482,560,510,78,True
+36,4,Bus / Van,Heavy,559,590,600,31,False
+37,35,Motorcycle,Moderate,478,534,540,56,False
+38,34,Motorcycle,Heavy,481,543,510,62,True
+39,12,Car,Light,421,438,510,17,False
+40,26,Motorcycle,Light,485,521,540,36,False
+41,8,Car,Heavy,498,547,540,49,True
+42,31,Motorcycle,Heavy,541,625,600,84,True
+43,29,Car,Light,433,473,510,40,False
+44,15,Motorcycle,Moderate,555,593,600,38,False
+45,4,Motorcycle,Moderate,512,524,540,12,False
+46,39,Car,Heavy,572,668,600,96,True
+47,19,Bus / Van,Moderate,429,481,510,52,False
+48,36,Motorcycle,Moderate,478,525,510,47,True
+49,28,Bus / Van,Moderate,444,522,510,78,True
+50,32,Car,Moderate,490,551,540,61,True
+51,31,Car,Moderate,524,584,600,60,False
+52,9,Motorcycle,Heavy,482,515,510,33,True
+53,16,Car,Moderate,456,491,540,35,False
+54,20,Car,Light,439,479,510,40,False
+55,21,Motorcycle,Light,546,577,600,31,False
+56,3,Car,Heavy,562,599,600,37,False
+57,23,Bus / Van,Heavy,511,590,600,79,False
+58,8,Car,Light,556,584,600,28,False
+59,30,Car,Light,483,533,540,50,False
+60,28,Motorcycle,Moderate,549,589,600,40,False
+61,37,Bus / Van,Light,470,558,510,88,True
+62,31,Car,Heavy,548,625,600,77,True
+63,16,Car,Moderate,566,616,600,50,True
+64,39,Bus / Van,Light,575,661,600,86,True
+65,18,Bus / Van,Heavy,496,561,540,65,True
+66,14,Motorcycle,Light,568,594,600,26,False
+67,37,Motorcycle,Light,488,557,540,69,True
+68,16,Motorcycle,Light,429,471,510,42,False
+69,4,Motorcycle,Light,565,576,600,11,False
+70,20,Motorcycle,Light,485,517,510,32,True
+71,33,Car,Light,478,544,510,66,True
+72,9,Car,Light,482,495,540,13,False
+73,20,Car,Light,467,507,510,40,False
+74,7,Bus / Van,Moderate,543,572,600,29,False
+75,28,Motorcycle,Moderate,514,568,540,54,True
+76,20,Motorcycle,Moderate,464,498,510,34,False
+77,14,Motorcycle,Moderate,548,568,600,20,False
+78,10,Bus / Van,Moderate,487,505,540,18,False
+79,24,Car,Heavy,449,508,510,59,False
+80,28,Car,Heavy,524,595,600,71,False
+81,38,Car,Light,485,548,540,63,True
+82,19,Motorcycle,Light,430,475,510,45,False
+83,8,Bus / Van,Light,541,571,600,30,False
+84,34,Motorcycle,Light,498,540,540,42,False
+85,26,Motorcycle,Moderate,560,612,600,52,True
+86,29,Bus / Van,Moderate,554,624,600,70,True
+87,5,Car,Light,476,487,540,11,False
+88,14,Motorcycle,Moderate,559,594,600,35,False
+89,31,Motorcycle,Moderate,425,485,510,60,False
+90,34,Motorcycle,Light,454,500,510,46,False
+91,18,Bus / Van,Heavy,459,534,540,75,False
+92,33,Car,Light,530,579,600,49,False
+93,34,Bus / Van,Heavy,493,591,540,98,True
+94,17,Car,Light,500,553,540,53,True
+95,37,Motorcycle,Heavy,526,606,600,80,True
+96,13,Motorcycle,Heavy,554,612,600,58,True
+97,11,Bus / Van,Heavy,559,612,600,53,True
+98,28,Motorcycle,Heavy,424,495,510,71,False
+99,26,Car,Heavy,544,615,600,71,True
+100,7,Car,Moderate,512,537,540,25,False
+101,34,Motorcycle,Heavy,483,551,540,68,True
+102,9,Bus / Van,Light,485,511,540,26,False
+103,33,Car,Moderate,428,489,510,61,False
+104,2,Bus / Van,Moderate,439,463,510,24,False
+105,33,Motorcycle,Heavy,503,585,540,82,True
+106,32,Car,Moderate,566,635,600,69,True
+107,32,Car,Moderate,536,600,600,64,False
+108,27,Motorcycle,Moderate,482,536,510,54,True
+109,20,Car,Light,554,589,600,35,False
+110,29,Car,Light,476,535,510,59,True
+111,12,Motorcycle,Moderate,574,590,600,16,False
+112,32,Bus / Van,Moderate,455,531,540,76,False
+113,23,Car,Light,510,536,540,26,False
+114,19,Car,Moderate,575,608,600,33,True
+115,21,Car,Moderate,454,514,540,60,False
+116,24,Motorcycle,Moderate,563,616,600,53,True
+117,3,Bus / Van,Moderate,462,477,540,15,False
+118,7,Bus / Van,Moderate,573,590,600,17,False
+119,11,Bus / Van,Light,505,510,540,5,False
+120,6,Bus / Van,Heavy,478,516,510,38,True
+121,19,Car,Heavy,529,609,600,80,True
+122,28,Car,Moderate,475,538,540,63,False
+123,27,Motorcycle,Moderate,484,530,540,46,False
+124,20,Bus / Van,Moderate,470,529,510,59,True
+125,35,Bus / Van,Heavy,480,568,510,88,True
+126,24,Car,Moderate,478,529,540,51,False
+127,5,Car,Heavy,470,509,510,39,False
+128,31,Car,Moderate,537,601,600,64,True
+129,24,Car,Moderate,530,590,600,60,False
+130,26,Motorcycle,Light,519,561,600,42,False
+131,24,Motorcycle,Heavy,543,610,600,67,True
+132,23,Motorcycle,Light,515,544,540,29,True
+133,5,Car,Moderate,467,497,510,30,False
+134,23,Bus / Van,Heavy,459,548,540,89,True
+135,33,Motorcycle,Light,480,520,540,40,False
+136,13,Bus / Van,Moderate,535,569,600,34,False
+137,25,Bus / Van,Light,455,521,510,66,True
+138,3,Car,Heavy,505,538,540,33,False
+139,15,Car,Light,456,496,540,40,False
+140,19,Bus / Van,Heavy,434,498,510,64,False
+141,40,Motorcycle,Light,420,489,510,69,False
+142,10,Car,Heavy,459,506,540,47,False
+143,12,Motorcycle,Heavy,466,514,510,48,True
+144,17,Motorcycle,Moderate,469,519,510,50,True
+145,40,Bus / Van,Heavy,499,606,540,107,True
+146,35,Car,Heavy,425,503,510,78,False
+147,3,Bus / Van,Heavy,479,511,540,32,False
+148,11,Bus / Van,Light,456,487,510,31,False
+149,34,Car,Moderate,422,479,510,57,False
+150,4,Car,Light,476,492,540,16,False
+151,35,Motorcycle,Moderate,515,571,600,56,False
+152,12,Car,Light,451,484,540,33,False
+153,37,Car,Moderate,570,625,600,55,True
+154,13,Motorcycle,Moderate,492,518,540,26,False
+155,18,Bus / Van,Moderate,467,505,540,38,False
+156,27,Bus / Van,Moderate,462,524,540,62,False
+157,6,Car,Heavy,566,608,600,42,True
+158,23,Bus / Van,Heavy,554,629,600,75,True
+159,21,Car,Moderate,539,586,600,47,False
+160,32,Bus / Van,Moderate,523,601,600,78,True
+161,40,Bus / Van,Heavy,508,620,540,112,True
+162,27,Bus / Van,Light,476,527,540,51,False
+163,17,Car,Light,556,594,600,38,False
+164,17,Bus / Van,Light,471,515,510,44,True
+165,18,Car,Moderate,481,528,540,47,False
+166,33,Motorcycle,Moderate,548,610,600,62,True
+167,14,Motorcycle,Heavy,474,525,540,51,False
+168,8,Car,Moderate,465,509,510,44,False
+169,15,Car,Moderate,461,499,540,38,False
+170,2,Bus / Van,Heavy,480,512,510,32,True
+171,6,Motorcycle,Heavy,519,551,600,32,False
+172,5,Motorcycle,Light,574,579,600,5,False
+173,32,Motorcycle,Moderate,437,484,510,47,False
+174,30,Motorcycle,Moderate,493,540,540,47,False
+175,29,Bus / Van,Light,550,612,600,62,True
+176,20,Car,Light,574,614,600,40,True
+177,29,Bus / Van,Heavy,439,527,510,88,True
+178,8,Bus / Van,Moderate,505,530,540,25,False
+179,37,Motorcycle,Moderate,472,542,540,70,True
+180,21,Car,Heavy,468,538,540,70,False
+181,38,Car,Moderate,430,505,510,75,False
+182,7,Bus / Van,Heavy,439,478,510,39,False
+183,21,Bus / Van,Heavy,556,632,600,76,True
+184,29,Car,Moderate,437,500,510,63,False
+185,21,Car,Moderate,431,468,510,37,False
+186,19,Car,Heavy,465,525,510,60,True
+187,8,Car,Heavy,477,522,510,45,True
+188,16,Bus / Van,Heavy,427,482,510,55,False
+189,11,Bus / Van,Light,506,535,540,29,False
+190,13,Car,Heavy,536,575,600,39,False
+191,28,Bus / Van,Moderate,470,552,510,82,True
+192,26,Car,Light,477,534,510,57,True
+193,25,Motorcycle,Moderate,434,479,510,45,False
+194,16,Motorcycle,Moderate,506,545,540,39,True
+195,39,Bus / Van,Light,441,505,510,64,False
+196,5,Bus / Van,Moderate,530,546,600,16,False
+197,15,Car,Heavy,512,564,540,52,True
+198,6,Car,Light,564,570,600,6,False
+199,15,Car,Moderate,463,508,540,45,False
+200,39,Car,Moderate,482,575,540,93,True
